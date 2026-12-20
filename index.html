@@ -4,132 +4,304 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ArkaVision | معماری و طراحی سه‌بعدی</title>
-<meta name="description" content="استودیو آرکاویژن؛ طراحی معماری، طراحی داخلی و مدل‌سازی سه‌بعدی.">
-<meta name="theme-color" content="#202720">
+<meta name="description" content="ArkaVision Studio؛ معماری، طراحی داخلی، مدل‌سازی سه‌بعدی و راهکارهای هوش مصنوعی.">
+<meta name="theme-color" content="#26332b">
+<title>ArkaVision Studio | معماری و طراحی سه‌بعدی</title>
+
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Tahoma,Arial,sans-serif;color:#252a25;background:#f8f8f5;line-height:1.9}
+html{scroll-behavior:smooth}
+body{
+ margin:0;
+ font-family:Tahoma,Arial,sans-serif;
+ color:#292d29;
+ background:#faf9f6;
+ line-height:1.9
+}
 a{text-decoration:none;color:inherit}
-header{height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;background:#fff}
-.logo{font-size:22px;font-weight:bold;letter-spacing:1px}
-.logo span{color:#9a805b}
+img{max-width:100%}
+header{
+ min-height:76px;
+ padding:12px 7%;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ background:#fff
+}
+.logo{font-size:24px;font-weight:bold;direction:ltr}
+.logo span{color:#ae8d5d}
+.logo small{display:block;font-size:10px;color:#777;font-weight:normal}
 nav{display:flex;gap:25px;font-size:13px}
-.hero{min-height:570px;background:linear-gradient(90deg,rgba(18,25,20,.83),rgba(18,25,20,.28)),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1800') center/cover;display:flex;align-items:center;padding:8%;color:white}
-.hero-content{max-width:620px}
-.hero small{color:#d8c4a5;letter-spacing:3px}
-h1{font-size:clamp(35px,5vw,60px);line-height:1.5;margin:15px 0}
-.hero p{font-size:16px;color:#eee;max-width:530px}
-.btn{display:inline-block;background:#a58a63;color:white;padding:11px 27px;margin-top:18px}
+nav a:hover{color:#ae8d5d}
+
+.hero{
+ min-height:560px;
+ display:flex;
+ align-items:center;
+ padding:65px 9%;
+ color:white;
+ background:
+ linear-gradient(90deg,rgba(17,25,20,.83),rgba(17,25,20,.12)),
+ url("villa-hero.jpg") center/cover no-repeat;
+}
+.hero-content{max-width:550px}
+.eyebrow{color:#dfc39a;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(34px,5vw,57px);line-height:1.55;margin:15px 0}
+.hero p{color:#eee;font-size:15px}
+.btn{
+ display:inline-block;
+ background:#ae8d5d;
+ color:white;
+ padding:11px 27px;
+ margin-top:15px;
+ border-radius:3px;
+ transition:.2s
+}
+.btn:hover{background:#8e7148}
+
 section{padding:75px 8%}
-.section-head{text-align:center;margin-bottom:38px}
-.section-head h2{font-size:29px;margin:0}
-.section-head p{color:#777;font-size:14px}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
-.about img{width:100%;height:350px;object-fit:cover}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{font-size:29px;margin:0}
+.heading p{font-size:13px;color:#858585}
+
+.about{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:45px;
+ align-items:center
+}
+.about img{
+ width:100%;
+ height:350px;
+ object-fit:cover;
+ border-radius:4px
+}
 .about h2{font-size:29px}
-.services{background:#eeeee8}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.service{background:white;padding:28px}
-.service h3{font-size:18px}
-.service p{font-size:13px;color:#777}
-.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
-.project{background:white}
-.project img{width:100%;height:270px;object-fit:cover;display:block}
-.project div{padding:15px 20px}
-.project p{font-size:13px;color:#777}
-.contact{background:#252d26;color:white;text-align:center}
-.contact p{color:#ddd}
-footer{padding:20px;text-align:center;background:#171d18;color:#bbb;font-size:12px}
-@media(max-width:700px){
-header{height:auto;padding:18px 5%;flex-direction:column;gap:10px}
-nav{gap:13px;flex-wrap:wrap;justify-content:center}
-.hero{min-height:490px}
-.about,.grid,.projects{grid-template-columns:1fr}
-section{padding:55px 6%}
+
+.services{background:#efeee8}
+.service-grid{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:17px
+}
+.service{
+ background:white;
+ padding:25px;
+ border:1px solid #eee;
+ border-radius:4px;
+ transition:.2s
+}
+.service:hover{transform:translateY(-4px)}
+.service .symbol{font-size:27px;color:#ae8d5d}
+.service h3{font-size:17px;margin:8px 0}
+.service p{font-size:13px;color:#777;margin:0}
+
+.projects{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:23px
+}
+.project{
+ background:white;
+ border:1px solid #eee;
+ overflow:hidden;
+ border-radius:4px
+}
+.project img{
+ width:100%;
+ height:280px;
+ object-fit:cover;
+ display:block;
+ transition:transform .4s
+}
+.project:hover img{transform:scale(1.03)}
+.project-info{padding:12px 18px}
+.project-info h3{margin:0;font-size:17px}
+.project-info p{font-size:12px;color:#888;margin:4px 0}
+
+.contact{
+ text-align:center;
+ color:white;
+ background:#26332b;
+ padding:65px 20px
+}
+.contact p{color:#ddd;font-size:14px}
+footer{
+ background:#18221c;
+ color:#bbb;
+ padding:20px 7%;
+ display:flex;
+ justify-content:space-between;
+ flex-wrap:wrap;
+ gap:10px;
+ font-size:12px
+}
+
+@media(max-width:750px){
+ header{flex-direction:column;gap:12px;padding:18px}
+ nav{gap:12px;flex-wrap:wrap;justify-content:center}
+ .hero{min-height:480px;padding:50px 7%}
+ section{padding:55px 6%}
+ .about{grid-template-columns:1fr;gap:20px}
+ .service-grid{grid-template-columns:repeat(2,1fr)}
+ .projects{grid-template-columns:1fr}
+ .project img{height:240px}
+}
+@media(max-width:420px){
+ .service-grid{grid-template-columns:1fr}
 }
 </style>
 </head>
+
 <body>
+
 <header>
-<div class="logo">ARKA<span>VISION</span></div>
-<nav>
-<a href="#home">خانه</a>
-<a href="#about">درباره ما</a>
-<a href="#services">خدمات</a>
-<a href="#projects">نمونه‌کارها</a>
-<a href="#contact">تماس</a>
-</nav>
+ <div class="logo">
+  ARKA<span>VISION</span>
+  <small>Architecture & 3D Studio</small>
+ </div>
+
+ <nav>
+  <a href="#home">خانه</a>
+  <a href="#about">درباره ما</a>
+  <a href="#services">خدمات</a>
+  <a href="#projects">نمونه‌کارها</a>
+  <a href="#contact">تماس</a>
+ </nav>
 </header>
 
 <main>
+
 <div class="hero" id="home">
-<div class="hero-content">
-<small>ARCHITECTURE · DESIGN · 3D</small>
-<h1>خلق فضاهایی فراتر از تصور</h1>
-<p>نگاهی تازه به معماری، طراحی داخلی و تجسم سه‌بعدی؛ ترکیبی از خلاقیت، فناوری و نگاه معمارانه.</p>
-<a class="btn" href="#projects">مشاهده پروژه‌ها</a>
-</div>
+ <div class="hero-content">
+  <div class="eyebrow">ARCHITECTURE · DESIGN · 3D</div>
+  <h1>خلق فضاهایی فراتر از تصور</h1>
+  <p>
+   نگاهی تازه به معماری، طراحی داخلی و تجسم سه‌بعدی؛
+   ترکیبی از خلاقیت، فناوری و نگاه معمارانه.
+  </p>
+  <a class="btn" href="#projects">مشاهده پروژه‌ها</a>
+ </div>
 </div>
 
 <section id="about">
-<div class="about">
-<div>
-<h2>درباره آرکاویژن</h2>
-<p>ArkaVision یک مجموعه خلاق در حوزه معماری، طراحی فضا و مدل‌سازی سه‌بعدی است.</p>
-<p>هدف ما ارائه ایده‌هایی کاربردی و زیبا برای تبدیل نیازها به فضاهای معمارانه است.</p>
-<a class="btn" href="#contact">ارتباط با ما</a>
-</div>
-<img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900" alt="طراحی داخلی مدرن">
-</div>
+ <div class="about">
+  <div>
+   <h2>درباره آرکاویژن</h2>
+   <p>
+    ArkaVision یک استودیو خلاق در حوزه معماری،
+    طراحی فضا و مدل‌سازی سه‌بعدی است.
+   </p>
+   <p>
+    هدف ما ارائه ایده‌های کاربردی، زیبا و
+    نوآورانه برای تبدیل نیازها به فضاهای معمارانه است.
+   </p>
+   <a class="btn" href="#contact">ارتباط با ما</a>
+  </div>
+  <img src="interior-living.jpg" alt="طراحی داخلی مدرن">
+ </div>
 </section>
 
 <section class="services" id="services">
-<div class="section-head">
-<h2>خدمات ما</h2>
-<p>راهکارهایی برای طراحی و نمایش بهتر فضا</p>
-</div>
-<div class="grid">
-<div class="service"><h3>معماری</h3><p>طراحی فضاهای مسکونی و معماری معاصر.</p></div>
-<div class="service"><h3>طراحی داخلی</h3><p>خلق فضاهای داخلی کاربردی و هماهنگ.</p></div>
-<div class="service"><h3>مدل‌سازی سه‌بعدی</h3><p>تجسم سه‌بعدی و ارائه تصاویر واقع‌گرایانه.</p></div>
-<div class="service"><h3>هوش مصنوعی</h3><p>استفاده از ابزارهای هوشمند در فرایند طراحی.</p></div>
-<div class="service"><h3>رندرینگ</h3><p>ارائه تصاویر و نمایش بصری پروژه‌ها.</p></div>
-<div class="service"><h3>مشاوره طراحی</h3><p>کمک به توسعه و بهبود ایده‌های معماری.</p></div>
-</div>
+ <div class="heading">
+  <h2>خدمات ما</h2>
+  <p>راهکارهایی برای طراحی و نمایش بهتر فضا</p>
+ </div>
+
+ <div class="service-grid">
+  <div class="service">
+   <div class="symbol">⌂</div>
+   <h3>طراحی معماری</h3>
+   <p>طراحی فضاهای مسکونی و معماری معاصر.</p>
+  </div>
+
+  <div class="service">
+   <div class="symbol">▧</div>
+   <h3>طراحی داخلی</h3>
+   <p>خلق فضاهای داخلی کاربردی و هماهنگ.</p>
+  </div>
+
+  <div class="service">
+   <div class="symbol">◇</div>
+   <h3>مدل‌سازی سه‌بعدی</h3>
+   <p>مدل‌سازی و تجسم سه‌بعدی فضاهای معماری.</p>
+  </div>
+
+  <div class="service">
+   <div class="symbol">✧</div>
+   <h3>هوش مصنوعی</h3>
+   <p>استفاده از ابزارهای هوشمند در فرایند طراحی.</p>
+  </div>
+
+  <div class="service">
+   <div class="symbol">▤</div>
+   <h3>رندرینگ</h3>
+   <p>ارائه تصاویر بصری از ایده‌های معماری.</p>
+  </div>
+
+  <div class="service">
+   <div class="symbol">⌘</div>
+   <h3>مشاوره طراحی</h3>
+   <p>کمک به توسعه و بهبود ایده‌های طراحی.</p>
+  </div>
+ </div>
 </section>
 
 <section id="projects">
-<div class="section-head">
-<h2>منتخب پروژه‌ها</h2>
-<p>نگاهی به ایده‌ها و مطالعات طراحی</p>
-</div>
-<div class="projects">
-<div class="project">
-<img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900" alt="پروژه معماری">
-<div><h3>خانه معاصر</h3><p>مطالعه معماری مسکونی</p></div>
-</div>
-<div class="project">
-<img src="https://images.unsplash.com/photo-1600210491369-e753d80a41f3?w=900" alt="طراحی داخلی">
-<div><h3>فضای داخلی مینیمال</h3><p>مطالعه طراحی داخلی</p></div>
-</div>
-<div class="project">
-<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900" alt="ویلای مدرن">
-<div><h3>ویلای مدرن</h3><p>مطالعه فرم و حجم</p></div>
-</div>
-<div class="project">
-<img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900" alt="فضای معماری">
-<div><h3>طراحی فضای زندگی</h3><p>مطالعه فضا و متریال</p></div>
-</div>
-</div>
+ <div class="heading">
+  <h2>منتخب پروژه‌ها</h2>
+  <p>نگاهی به ایده‌ها و مطالعات طراحی</p>
+ </div>
+
+ <div class="projects">
+
+  <div class="project">
+   <img src="villa-hero.jpg" alt="نمای ویلای مدرن">
+   <div class="project-info">
+    <h3>ویلای مدرن</h3>
+    <p>مطالعه معماری مسکونی</p>
+   </div>
+  </div>
+
+  <div class="project">
+   <img src="interior-living.jpg" alt="فضای داخلی مینیمال">
+   <div class="project-info">
+    <h3>فضای داخلی مینیمال</h3>
+    <p>مطالعه طراحی داخلی</p>
+   </div>
+  </div>
+
+  <div class="project">
+   <img src="villa-hero.jpg" alt="خانه معاصر">
+   <div class="project-info">
+    <h3>خانه معاصر</h3>
+    <p>مطالعه فرم و حجم</p>
+   </div>
+  </div>
+
+  <div class="project">
+   <img src="interior-living.jpg" alt="طراحی فضای زندگی">
+   <div class="project-info">
+    <h3>طراحی فضای زندگی</h3>
+    <p>مطالعه فضا و متریال</p>
+   </div>
+  </div>
+
+ </div>
 </section>
 
 <section class="contact" id="contact">
-<h2>بیایید درباره ایده شما صحبت کنیم</h2>
-<p>برای همکاری و دریافت اطلاعات بیشتر با ما در ارتباط باشید.</p>
-<a class="btn" href="mailto:YOUR-EMAIL@example.com">ارسال ایمیل</a>
+ <h2>بیایید درباره ایده شما صحبت کنیم</h2>
+ <p>برای همکاری و دریافت اطلاعات بیشتر با ما در ارتباط باشید.</p>
+ <a class="btn" href="mailto:YOUR-EMAIL@example.com">ارسال ایمیل</a>
 </section>
+
 </main>
-<footer>© ArkaVision Studio — تمامی حقوق محفوظ است.</footer>
+
+<footer>
+ <span>© ArkaVision Studio</span>
+ <span>معماری · طراحی · فناوری</span>
+</footer>
+
 </body>
 </html>
